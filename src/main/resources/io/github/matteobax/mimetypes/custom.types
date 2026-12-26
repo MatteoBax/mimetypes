@@ -1,0 +1,6 @@
+# Copyright 2026 Matteo Basso
+# SPDX-License-Identifier: Apache-2.0
+
+# Resolving duplicate extensions in mime.types
+application/x-ms-wmz     wmz
+text/vnd.dvb.subtitle    sub
